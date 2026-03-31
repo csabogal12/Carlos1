@@ -1,0 +1,19 @@
+# Environment
+.env
+
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
+backend/expenses.db
+**/__pycache__/
+*.pyc
+
+# Node
+whatsapp_connector/node_modules/
+whatsapp_connector/.wwebjs_auth/
+whatsapp_connector/.wwebjs_cache/
+
+# OS
+.DS_Store
+Thumbs.db
